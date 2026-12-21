@@ -10,6 +10,11 @@ const VoterPage = () => {
 			<Head>
 				{/* Referral links (/?refId=...) are the same page; point Google at the clean URL */}
 				<link rel="canonical" href="https://vearn.co/" />
+				<meta property="og:url" content="https://vearn.co/" />
+				<meta property="og:type" content="website" />
+				<meta property="og:site_name" content="VEARN" />
+				<meta property="og:title" content="VEARN: Get paid to vote, click, watch videos and do surveys" />
+				<meta property="og:description" content="Earn rewards by completing simple tasks on your favourite social media platforms, right from home." />
 			</Head>
 			<Grid
 				// Light mode gets the soft pastel mesh; the dark gold-line artwork only suits dark mode.
@@ -32,7 +37,7 @@ const VoterPage = () => {
 			>
 				<GridItem colSpan={4} h="full">
 					<Box pt={{ md: "16", base: "10" }} w="80%" mx="auto">
-						<Text fontSize="4xl" fontWeight="bold">
+						<Text as="h1" fontSize="4xl" fontWeight="bold">
 							Engage and Earn
 						</Text>
 						<Text fontSize="sm" color="text.muted" maxW="400px">
@@ -92,7 +97,7 @@ const VoterPage = () => {
 	);
 };
 
-VoterPage.title = "Paid to Vote, Paid To Click, Paid To Watch Videos, Paid To do Surveys | VEARN";
+VoterPage.title = "VEARN: Get paid to vote, click, watch videos and do surveys";
 
 export async function getStaticProps() {
 	return {
